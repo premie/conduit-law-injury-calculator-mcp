@@ -117,6 +117,7 @@ Conduit Law is licensed for litigation in Arizona, Colorado, California and Kans
 
 - MCP server docs: <https://conduit.law/mcp>
 - Web settlement calculator: <https://conduit.law/settlement-calculator>
+- Chrome extension: <https://chromewebstore.google.com/detail/conduit-law-settlement-ca/cadkeakdfmafhioekjfegmbnnlnafabp>
 - Privacy policy: <https://conduit.law/privacy-policy>
 - Contact: main@conduit.law
 
