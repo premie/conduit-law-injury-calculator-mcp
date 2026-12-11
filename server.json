@@ -3,7 +3,7 @@
   "name": "law.conduit/injury-settlement-calculator",
   "title": "Conduit Law Injury Settlement Calculator",
   "description": "Free, zero-PII injury settlement ranges, filing deadlines and cited injury law for all 50 states.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://conduit.law/mcp",
   "repository": {
     "url": "https://github.com/premie/conduit-law-injury-calculator-mcp",
@@ -13,6 +13,15 @@
     {
       "type": "streamable-http",
       "url": "https://conduit.law/api/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://conduit.law/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
     }
   ]
 }
