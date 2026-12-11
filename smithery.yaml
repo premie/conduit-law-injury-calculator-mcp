@@ -1,0 +1,22 @@
+# Smithery manifest for a hosted remote MCP server.
+# Nothing is built or run from this repository: Smithery lists hosted servers
+# by their public Streamable HTTP URL and scans tools/list on the live endpoint
+# (static metadata: https://conduit.law/.well-known/mcp/server-card.json).
+name: law.conduit/injury-settlement-calculator
+displayName: Conduit Law Injury Settlement Calculator
+description: Free, zero-PII injury settlement ranges, filing deadlines and cited injury law for all 50 states.
+homepage: https://conduit.law/mcp
+repository: https://github.com/premie/conduit-law-injury-calculator-mcp
+license: MIT
+runtime: remote
+remote:
+  type: streamable-http
+  url: https://conduit.law/api/mcp
+  auth: none
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    properties: {}
+    additionalProperties: false
+  exampleConfig: {}
